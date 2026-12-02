@@ -1,0 +1,8 @@
+# Raw originals (100 MB+, includes the PDF with a home address) — keep off GitHub
+Media/
+
+# Local tooling
+.claude/
+.vercel/
+.DS_Store
+**/.DS_Store
